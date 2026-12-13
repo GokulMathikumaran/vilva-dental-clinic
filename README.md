@@ -1,34 +1,48 @@
+
 <div align="center">
 
 # VILVA DENTAL CLINIC
 
 ### Healthcare Website Design & Development
 
+Creating a patient-friendly digital experience.
+
 [![Live Website](https://img.shields.io/badge/Live_Website-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vilva-dental-clinic-75c4d.web.app/)
 
 </div>
 
+---
+
 ## Project Overview
 
-A healthcare website designed to establish a professional online presence for Vilva Dental Clinic and help patients explore dental care services.
+Vilva Dental Clinic is a healthcare website designed
+to establish a professional online presence and
+help patients explore dental care services.
 
 ## My Role
 
 **UI/UX Designer & Web Developer**
 
-- Website interface design and visual layout
+- Website UI/UX design
+- Visual design and layout
 - Frontend development
-- Patient-focused information presentation
+- Patient-focused user experience
 
-## Design Objectives
+## Design Approach
 
-- Clear visual hierarchy
+- Clean and professional healthcare interface
+- Clear typography and visual hierarchy
 - Intuitive navigation
-- Professional, trust-focused healthcare experience
+- Patient-friendly information presentation
+- Trust-focused digital experience
 
 ## Project Preview
 
-[Explore the live website](https://vilva-dental-clinic-75c4d.web.app/)
+![Vilva Dental Clinic](./vilva-homepage.png)
+
+## Live Website
+
+[Explore Vilva Dental Clinic](https://vilva-dental-clinic-75c4d.web.app/)
 
 ## Designer & Developer
 
@@ -36,8 +50,12 @@ A healthcare website designed to establish a professional online presence for Vi
 
 - [LinkedIn](https://www.linkedin.com/in/gokulmathikumaran)
 - [Behance](https://www.behance.net/Gokulmathikumaran)
-- [GitHub](https://github.com/GokulMathikumaran)
+- [GitHub](https://github.com/gokulmathikumaran)
+
+---
 
 ## Repository Notice
 
-This repository is a portfolio showcase. Proprietary source code is not included.
+This repository is a portfolio showcase documenting
+my design and development work. Proprietary source
+code is not included.
